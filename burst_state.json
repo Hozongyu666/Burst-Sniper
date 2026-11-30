@@ -21188,7 +21188,7 @@
     "LONG_BULLA/USDT:USDT": 1795980347.6869802,
     "LONG_QQQSTOCK/USDT:USDT": 1796040078.1650167,
     "LONG_XLV/USDT:USDT": 1795980660.8290088,
-    "LONG_RAM/USDT:USDT": 1796025045.1952975,
+    "LONG_RAM/USDT:USDT": 1796041345.0967393,
     "LONG_MEGA/USDT:USDT": 1796035850.949437,
     "LONG_PEPE/USDT:USDT": 1796011542.6274867,
     "LONG_INTCSTOCK/USDT:USDT": 1796034656.0917442,
@@ -21236,7 +21236,7 @@
     "LONG_SPY/USDT:USDT": 1796040078.1650167,
     "LONG_RARE/USDT:USDT": 1796023541.9469447,
     "LONG_CSOPSKHYNIX2L/USDT:USDT": 1796031059.9731314,
-    "LONG_SAMSUNGSTOCK/USDT:USDT": 1796037942.7125926,
+    "LONG_SAMSUNGSTOCK/USDT:USDT": 1796041345.0967393,
     "LONG_PYTH/USDT:USDT": 1796034056.381645,
     "LONG_VVV/USDT:USDT": 1795998051.7104802,
     "LONG_S/USDT:USDT": 1796033450.4576306,
@@ -21251,7 +21251,7 @@
     "LONG_SOXL/USDT:USDT": 1796007340.683335,
     "LONG_SNDKSTOCK/USDT:USDT": 1796039459.8639748,
     "LONG_OGN/USDT:USDT": 1796024450.93554,
-    "LONG_SKHYSTOCK/USDT:USDT": 1796037053.523382,
+    "LONG_SKHYSTOCK/USDT:USDT": 1796041345.0967393,
     "LONG_XPD/USDT:USDT": 1796001055.500056,
     "LONG_NVIDIA/USDT:USDT": 1796001055.500056,
     "LONG_TRUMPOFFICIAL/USDT:USDT": 1796025670.0690742,
@@ -21339,7 +21339,7 @@
     "LONG_RE/USDT:USDT": 1796034656.0917442,
     "LONG_LPT/USDT:USDT": 1796027468.6683793,
     "LONG_PENGU/USDT:USDT": 1796030458.9436522,
-    "SHORT_YB/USDT:USDT": 1796038259.5923948,
+    "SHORT_YB/USDT:USDT": 1796041345.0967393,
     "LONG_MANTRA/USDT:USDT": 1796033450.4576306,
     "LONG_TOYOTASTOCK/USDT:USDT": 1796033450.4576306,
     "LONG_GRT/USDT:USDT": 1796033753.606351,
@@ -21369,7 +21369,7 @@
       "win_tp2_u": 16.012575150300606,
       "tp1_hit": false,
       "created_at": 1795998343.52796,
-      "last_checked_ms": 1798581720000
+      "last_checked_ms": 1798599660000
     },
     "CFX/USDT:USDT": {
       "side": "LONG",
@@ -21384,7 +21384,7 @@
       "win_tp2_u": 21.090234374999977,
       "tp1_hit": false,
       "created_at": 1795998655.5790167,
-      "last_checked_ms": 1796041200000
+      "last_checked_ms": 1796041320000
     },
     "MUSTOCK/USDT:USDT": {
       "side": "LONG",
@@ -21399,7 +21399,7 @@
       "win_tp2_u": 18.893697290842663,
       "tp1_hit": false,
       "created_at": 1795998655.5790167,
-      "last_checked_ms": 1798564080000
+      "last_checked_ms": 1798582020000
     },
     "B/USDT:USDT": {
       "side": "LONG",
@@ -21414,7 +21414,7 @@
       "win_tp2_u": 22.572457627118656,
       "tp1_hit": true,
       "created_at": 1795999554.3339708,
-      "last_checked_ms": 1796041200000
+      "last_checked_ms": 1796041320000
     },
     "DRAM/USDT:USDT": {
       "side": "LONG",
@@ -21429,7 +21429,7 @@
       "win_tp2_u": 19.404733350344458,
       "tp1_hit": false,
       "created_at": 1796000471.2917495,
-      "last_checked_ms": 1798458300000
+      "last_checked_ms": 1798476240000
     },
     "MSFTSTOCK/USDT:USDT": {
       "side": "LONG",
@@ -21444,7 +21444,7 @@
       "win_tp2_u": 13.35,
       "tp1_hit": false,
       "created_at": 1796000748.5498366,
-      "last_checked_ms": 1798440600000
+      "last_checked_ms": 1798458540000
     },
     "SOXL/USDT:USDT": {
       "side": "LONG",
@@ -21459,7 +21459,7 @@
       "win_tp2_u": 33.6,
       "tp1_hit": false,
       "created_at": 1796000748.5498366,
-      "last_checked_ms": 1798440600000
+      "last_checked_ms": 1798458540000
     },
     "SNDKSTOCK/USDT:USDT": {
       "side": "LONG",
@@ -21474,7 +21474,7 @@
       "win_tp2_u": 32.28295704845808,
       "tp1_hit": false,
       "created_at": 1796000748.5498366,
-      "last_checked_ms": 1798440600000
+      "last_checked_ms": 1798458540000
     },
     "OGN/USDT:USDT": {
       "side": "LONG",
@@ -21489,7 +21489,7 @@
       "win_tp2_u": 26.84516648764766,
       "tp1_hit": false,
       "created_at": 1796001055.500056,
-      "last_checked_ms": 1796041200000
+      "last_checked_ms": 1796041320000
     },
     "XPD/USDT:USDT": {
       "side": "LONG",
@@ -21504,7 +21504,7 @@
       "win_tp2_u": 13.35,
       "tp1_hit": false,
       "created_at": 1796001055.500056,
-      "last_checked_ms": 1796041200000
+      "last_checked_ms": 1796041320000
     },
     "TRUMPOFFICIAL/USDT:USDT": {
       "side": "LONG",
@@ -21519,7 +21519,7 @@
       "win_tp2_u": 19.54551282051268,
       "tp1_hit": false,
       "created_at": 1796001055.500056,
-      "last_checked_ms": 1796041200000
+      "last_checked_ms": 1796041320000
     },
     "MSCISTOCK/USDT:USDT": {
       "side": "LONG",
@@ -21534,7 +21534,7 @@
       "win_tp2_u": 13.35,
       "tp1_hit": false,
       "created_at": 1796001346.3583834,
-      "last_checked_ms": 1798405320000
+      "last_checked_ms": 1798423260000
     },
     "FOGO/USDT:USDT": {
       "side": "LONG",
@@ -21549,7 +21549,7 @@
       "win_tp2_u": 33.19769180754228,
       "tp1_hit": false,
       "created_at": 1796001346.3583834,
-      "last_checked_ms": 1796041200000
+      "last_checked_ms": 1796041320000
     },
     "JASMY/USDT:USDT": {
       "side": "LONG",
@@ -21564,7 +21564,7 @@
       "win_tp2_u": 23.6551592568017,
       "tp1_hit": false,
       "created_at": 1796001652.5157268,
-      "last_checked_ms": 1796041200000
+      "last_checked_ms": 1796041320000
     },
     "ANTHROPIC/USDT:USDT": {
       "side": "LONG",
@@ -21579,7 +21579,7 @@
       "win_tp2_u": 13.35,
       "tp1_hit": true,
       "created_at": 1796002850.868969,
-      "last_checked_ms": 1798317120000
+      "last_checked_ms": 1798335060000
     },
     "UAI/USDT:USDT": {
       "side": "LONG",
@@ -21594,7 +21594,7 @@
       "win_tp2_u": 29.9415321066466,
       "tp1_hit": false,
       "created_at": 1796003151.7886133,
-      "last_checked_ms": 1796041200000
+      "last_checked_ms": 1796041320000
     },
     "SYN/USDT:USDT": {
       "side": "LONG",
@@ -21609,7 +21609,7 @@
       "win_tp2_u": 21.83543233082705,
       "tp1_hit": false,
       "created_at": 1796003445.513697,
-      "last_checked_ms": 1796041200000
+      "last_checked_ms": 1796041320000
     },
     "PLTRSTOCK/USDT:USDT": {
       "side": "LONG",
@@ -21624,7 +21624,7 @@
       "win_tp2_u": 13.35,
       "tp1_hit": false,
       "created_at": 1796003743.0071316,
-      "last_checked_ms": 1798264200000
+      "last_checked_ms": 1798282140000
     },
     "NIL/USDT:USDT": {
       "side": "LONG",
@@ -21639,7 +21639,7 @@
       "win_tp2_u": 20.580538922155732,
       "tp1_hit": false,
       "created_at": 1796003743.0071316,
-      "last_checked_ms": 1796041200000
+      "last_checked_ms": 1796041320000
     },
     "CRWVSTOCK/USDT:USDT": {
       "side": "LONG",
@@ -21654,7 +21654,7 @@
       "win_tp2_u": 13.35,
       "tp1_hit": false,
       "created_at": 1796004071.7056963,
-      "last_checked_ms": 1798246620000
+      "last_checked_ms": 1798264560000
     },
     "GOOGLSTOCK/USDT:USDT": {
       "side": "LONG",
@@ -21669,7 +21669,7 @@
       "win_tp2_u": 13.35,
       "tp1_hit": false,
       "created_at": 1796004071.7056963,
-      "last_checked_ms": 1798246620000
+      "last_checked_ms": 1798264560000
     },
     "HK50/USDT:USDT": {
       "side": "LONG",
@@ -21684,7 +21684,7 @@
       "win_tp2_u": 13.35,
       "tp1_hit": false,
       "created_at": 1796004347.2685468,
-      "last_checked_ms": 1798228920000
+      "last_checked_ms": 1798246860000
     },
     "1000BONK/USDT:USDT": {
       "side": "LONG",
@@ -21699,7 +21699,7 @@
       "win_tp2_u": 13.35,
       "tp1_hit": false,
       "created_at": 1796004347.2685468,
-      "last_checked_ms": 1796041200000
+      "last_checked_ms": 1796041320000
     },
     "TSMSTOCK/USDT:USDT": {
       "side": "LONG",
@@ -21714,7 +21714,7 @@
       "win_tp2_u": 13.35,
       "tp1_hit": false,
       "created_at": 1796004951.3846614,
-      "last_checked_ms": 1798193640000
+      "last_checked_ms": 1798211580000
     },
     "OKB/USDT:USDT": {
       "side": "LONG",
@@ -21729,7 +21729,7 @@
       "win_tp2_u": 13.35,
       "tp1_hit": false,
       "created_at": 1796005852.7360947,
-      "last_checked_ms": 1796041200000
+      "last_checked_ms": 1796041320000
     },
     "ALUMINUM/USDT:USDT": {
       "side": "LONG",
@@ -21744,7 +21744,7 @@
       "win_tp2_u": 13.35,
       "tp1_hit": false,
       "created_at": 1796005852.7360947,
-      "last_checked_ms": 1798140720000
+      "last_checked_ms": 1798158660000
     },
     "SLSSTOCK/USDT:USDT": {
       "side": "LONG",
@@ -21759,7 +21759,7 @@
       "win_tp2_u": 14.048599852616059,
       "tp1_hit": false,
       "created_at": 1796006139.586808,
-      "last_checked_ms": 1798105140000
+      "last_checked_ms": 1798123080000
     },
     "FLOKI/USDT:USDT": {
       "side": "LONG",
@@ -21774,7 +21774,7 @@
       "win_tp2_u": 13.35,
       "tp1_hit": false,
       "created_at": 1796006459.4987364,
-      "last_checked_ms": 1796041200000
+      "last_checked_ms": 1796041320000
     },
     "RKLBSTOCK/USDT:USDT": {
       "side": "LONG",
@@ -21789,7 +21789,7 @@
       "win_tp2_u": 13.35,
       "tp1_hit": false,
       "created_at": 1796006750.9204416,
-      "last_checked_ms": 1798069860000
+      "last_checked_ms": 1798087800000
     },
     "WLD/USDT:USDT": {
       "side": "LONG",
@@ -21804,7 +21804,7 @@
       "win_tp2_u": 14.92536915504504,
       "tp1_hit": false,
       "created_at": 1796006750.9204416,
-      "last_checked_ms": 1796041260000
+      "last_checked_ms": 1796041320000
     },
     "UNITREE/USDT:USDT": {
       "side": "LONG",
@@ -21819,7 +21819,7 @@
       "win_tp2_u": 33.6,
       "tp1_hit": false,
       "created_at": 1796007057.2857356,
-      "last_checked_ms": 1798052220000
+      "last_checked_ms": 1798070160000
     },
     "SKHYSTOCK/USDT:USDT": {
       "side": "LONG",
@@ -21834,7 +21834,7 @@
       "win_tp2_u": 19.595814122785686,
       "tp1_hit": false,
       "created_at": 1796007340.683335,
-      "last_checked_ms": 1798034580000
+      "last_checked_ms": 1798052520000
     },
     "MERL/USDT:USDT": {
       "side": "LONG",
@@ -21849,7 +21849,7 @@
       "win_tp2_u": 13.35,
       "tp1_hit": false,
       "created_at": 1796007340.683335,
-      "last_checked_ms": 1796041200000
+      "last_checked_ms": 1796041320000
     },
     "LYN/USDT:USDT": {
       "side": "LONG",
@@ -21864,7 +21864,7 @@
       "win_tp2_u": 33.6,
       "tp1_hit": false,
       "created_at": 1796008250.320606,
-      "last_checked_ms": 1796041200000
+      "last_checked_ms": 1796041320000
     },
     "GIGADEVSTOCK/USDT:USDT": {
       "side": "LONG",
@@ -21879,7 +21879,7 @@
       "win_tp2_u": 33.6,
       "tp1_hit": false,
       "created_at": 1796008546.4082918,
-      "last_checked_ms": 1797964020000
+      "last_checked_ms": 1797981960000
     },
     "MANA/USDT:USDT": {
       "side": "LONG",
@@ -21894,7 +21894,7 @@
       "win_tp2_u": 17.37193776008686,
       "tp1_hit": false,
       "created_at": 1796008546.4082918,
-      "last_checked_ms": 1796041200000
+      "last_checked_ms": 1796041320000
     },
     "LEAD/USDT:USDT": {
       "side": "LONG",
@@ -21909,7 +21909,7 @@
       "win_tp2_u": 13.35,
       "tp1_hit": false,
       "created_at": 1796008546.4082918,
-      "last_checked_ms": 1797964020000
+      "last_checked_ms": 1797981960000
     },
     "MURATASTOCK/USDT:USDT": {
       "side": "LONG",
@@ -21924,7 +21924,7 @@
       "win_tp2_u": 15.658307926829105,
       "tp1_hit": false,
       "created_at": 1796009145.6366675,
-      "last_checked_ms": 1797928740000
+      "last_checked_ms": 1797946680000
     },
     "MINIMAXSTOCK/USDT:USDT": {
       "side": "LONG",
@@ -21939,7 +21939,7 @@
       "win_tp2_u": 33.6,
       "tp1_hit": false,
       "created_at": 1796010936.9238172,
-      "last_checked_ms": 1797822900000
+      "last_checked_ms": 1797840840000
     },
     "NAS100/USDT:USDT": {
       "side": "LONG",
@@ -21954,7 +21954,7 @@
       "win_tp2_u": 13.35,
       "tp1_hit": false,
       "created_at": 1796013062.40176,
-      "last_checked_ms": 1797699480000
+      "last_checked_ms": 1797717420000
     },
     "GPS/USDT:USDT": {
       "side": "LONG",
@@ -21969,7 +21969,7 @@
       "win_tp2_u": 15.02857142857157,
       "tp1_hit": false,
       "created_at": 1796013648.4656858,
-      "last_checked_ms": 1796041200000
+      "last_checked_ms": 1796041320000
     },
     "KAITO/USDT:USDT": {
       "side": "LONG",
@@ -21984,7 +21984,7 @@
       "win_tp2_u": 20.7204453441295,
       "tp1_hit": false,
       "created_at": 1796013648.4656858,
-      "last_checked_ms": 1796041200000
+      "last_checked_ms": 1796041320000
     },
     "CLANKER/USDT:USDT": {
       "side": "LONG",
@@ -21999,7 +21999,7 @@
       "win_tp2_u": 15.423159366262775,
       "tp1_hit": false,
       "created_at": 1796015447.8845282,
-      "last_checked_ms": 1796041260000
+      "last_checked_ms": 1796041320000
     },
     "DELLSTOCK/USDT:USDT": {
       "side": "LONG",
@@ -22014,7 +22014,7 @@
       "win_tp2_u": 15.163389986219636,
       "tp1_hit": false,
       "created_at": 1796015447.8845282,
-      "last_checked_ms": 1797558300000
+      "last_checked_ms": 1797576240000
     },
     "KAVA/USDT:USDT": {
       "side": "LONG",
@@ -22029,7 +22029,7 @@
       "win_tp2_u": 13.35,
       "tp1_hit": false,
       "created_at": 1796017246.122269,
-      "last_checked_ms": 1796041200000
+      "last_checked_ms": 1796041320000
     },
     "TGTSTOCK/USDT:USDT": {
       "side": "LONG",
@@ -22044,7 +22044,7 @@
       "win_tp2_u": 13.35,
       "tp1_hit": false,
       "created_at": 1796017850.101221,
-      "last_checked_ms": 1797417180000
+      "last_checked_ms": 1797435120000
     },
     "SKR/USDT:USDT": {
       "side": "LONG",
@@ -22059,7 +22059,7 @@
       "win_tp2_u": 13.35,
       "tp1_hit": false,
       "created_at": 1796017850.101221,
-      "last_checked_ms": 1796041260000
+      "last_checked_ms": 1796041320000
     },
     "ID/USDT:USDT": {
       "side": "LONG",
@@ -22074,7 +22074,7 @@
       "win_tp2_u": 17.014869029275843,
       "tp1_hit": false,
       "created_at": 1796018472.9571679,
-      "last_checked_ms": 1796041260000
+      "last_checked_ms": 1796041320000
     },
     "MNT/USDT:USDT": {
       "side": "LONG",
@@ -22089,7 +22089,7 @@
       "win_tp2_u": 22.0001652262329,
       "tp1_hit": false,
       "created_at": 1796018472.9571679,
-      "last_checked_ms": 1796041200000
+      "last_checked_ms": 1796041320000
     },
     "CC/USDT:USDT": {
       "side": "LONG",
@@ -22104,7 +22104,7 @@
       "win_tp2_u": 13.35,
       "tp1_hit": false,
       "created_at": 1796018748.1949024,
-      "last_checked_ms": 1796041260000
+      "last_checked_ms": 1796041320000
     },
     "SMTCSTOCK/USDT:USDT": {
       "side": "LONG",
@@ -22119,7 +22119,7 @@
       "win_tp2_u": 13.35,
       "tp1_hit": false,
       "created_at": 1796019060.8976574,
-      "last_checked_ms": 1797346680000
+      "last_checked_ms": 1797364620000
     },
     "COPPER/USDT:USDT": {
       "side": "LONG",
@@ -22134,7 +22134,7 @@
       "win_tp2_u": 13.35,
       "tp1_hit": false,
       "created_at": 1796019060.8976574,
-      "last_checked_ms": 1796041200000
+      "last_checked_ms": 1796041320000
     },
     "W/USDT:USDT": {
       "side": "LONG",
@@ -22149,7 +22149,7 @@
       "win_tp2_u": 13.35,
       "tp1_hit": false,
       "created_at": 1796019941.8937342,
-      "last_checked_ms": 1796041260000
+      "last_checked_ms": 1796041320000
     },
     "TAIYOYUDENSTOCK/USDT:USDT": {
       "side": "LONG",
@@ -22164,7 +22164,7 @@
       "win_tp2_u": 22.017805200528933,
       "tp1_hit": false,
       "created_at": 1796020268.9154823,
-      "last_checked_ms": 1797276120000
+      "last_checked_ms": 1797294060000
     },
     "OP/USDT:USDT": {
       "side": "LONG",
@@ -22179,7 +22179,7 @@
       "win_tp2_u": 13.35,
       "tp1_hit": false,
       "created_at": 1796020853.4283066,
-      "last_checked_ms": 1796041260000
+      "last_checked_ms": 1796041320000
     },
     "SAGA/USDT:USDT": {
       "side": "LONG",
@@ -22194,7 +22194,7 @@
       "win_tp2_u": 13.35,
       "tp1_hit": false,
       "created_at": 1796021152.708202,
-      "last_checked_ms": 1796041260000
+      "last_checked_ms": 1796041320000
     },
     "AAPLSTOCK/USDT:USDT": {
       "side": "LONG",
@@ -22209,7 +22209,7 @@
       "win_tp2_u": 13.35,
       "tp1_hit": false,
       "created_at": 1796021746.7828016,
-      "last_checked_ms": 1797187860000
+      "last_checked_ms": 1797205800000
     },
     "AVAAI/USDT:USDT": {
       "side": "LONG",
@@ -22224,7 +22224,7 @@
       "win_tp2_u": 33.6,
       "tp1_hit": false,
       "created_at": 1796022069.7378833,
-      "last_checked_ms": 1796041260000
+      "last_checked_ms": 1796041320000
     },
     "RIVER/USDT:USDT": {
       "side": "LONG",
@@ -22239,7 +22239,7 @@
       "win_tp2_u": 26.29379664179094,
       "tp1_hit": false,
       "created_at": 1796022344.9153554,
-      "last_checked_ms": 1796041200000
+      "last_checked_ms": 1796041320000
     },
     "NGAS/USDT:USDT": {
       "side": "LONG",
@@ -22254,7 +22254,7 @@
       "win_tp2_u": 13.35,
       "tp1_hit": false,
       "created_at": 1796022344.9153554,
-      "last_checked_ms": 1797152580000
+      "last_checked_ms": 1797170520000
     },
     "HIVE/USDT:USDT": {
       "side": "LONG",
@@ -22269,7 +22269,7 @@
       "win_tp2_u": 13.35,
       "tp1_hit": false,
       "created_at": 1796022652.176463,
-      "last_checked_ms": 1796041260000
+      "last_checked_ms": 1796041320000
     },
     "RAY/USDT:USDT": {
       "side": "LONG",
@@ -22284,7 +22284,7 @@
       "win_tp2_u": 17.970468962392392,
       "tp1_hit": false,
       "created_at": 1796022652.176463,
-      "last_checked_ms": 1796041260000
+      "last_checked_ms": 1796041320000
     },
     "ORCA/USDT:USDT": {
       "side": "LONG",
@@ -22299,7 +22299,7 @@
       "win_tp2_u": 20.81658711217181,
       "tp1_hit": false,
       "created_at": 1796022951.5476973,
-      "last_checked_ms": 1796041260000
+      "last_checked_ms": 1796041320000
     },
     "NEIROCTO/USDT:USDT": {
       "side": "LONG",
@@ -22314,7 +22314,7 @@
       "win_tp2_u": 13.35,
       "tp1_hit": false,
       "created_at": 1796023259.0819244,
-      "last_checked_ms": 1796041260000
+      "last_checked_ms": 1796041320000
     },
     "AVGOSTOCK/USDT:USDT": {
       "side": "LONG",
@@ -22329,7 +22329,7 @@
       "win_tp2_u": 13.35,
       "tp1_hit": false,
       "created_at": 1796023541.9469447,
-      "last_checked_ms": 1797082020000
+      "last_checked_ms": 1797099960000
     },
     "PARTI/USDT:USDT": {
       "side": "LONG",
@@ -22344,7 +22344,7 @@
       "win_tp2_u": 28.203681209717406,
       "tp1_hit": true,
       "created_at": 1796024450.93554,
-      "last_checked_ms": 1796041260000
+      "last_checked_ms": 1796041320000
     },
     "NBISSTOCK/USDT:USDT": {
       "side": "LONG",
@@ -22359,7 +22359,7 @@
       "win_tp2_u": 13.35,
       "tp1_hit": false,
       "created_at": 1796024450.93554,
-      "last_checked_ms": 1797029100000
+      "last_checked_ms": 1797047040000
     },
     "RAM/USDT:USDT": {
       "side": "LONG",
@@ -22374,7 +22374,7 @@
       "win_tp2_u": 29.233384146341468,
       "tp1_hit": false,
       "created_at": 1796025045.1952975,
-      "last_checked_ms": 1796993820000
+      "last_checked_ms": 1797011760000
     },
     "NMR/USDT:USDT": {
       "side": "LONG",
@@ -22389,7 +22389,7 @@
       "win_tp2_u": 13.35,
       "tp1_hit": false,
       "created_at": 1796025045.1952975,
-      "last_checked_ms": 1796041260000
+      "last_checked_ms": 1796041320000
     },
     "HUMA/USDT:USDT": {
       "side": "LONG",
@@ -22404,7 +22404,7 @@
       "win_tp2_u": 33.366282330944244,
       "tp1_hit": false,
       "created_at": 1796025670.0690742,
-      "last_checked_ms": 1796041260000
+      "last_checked_ms": 1796041320000
     },
     "INTCSTOCK/USDT:USDT": {
       "side": "LONG",
@@ -22419,7 +22419,7 @@
       "win_tp2_u": 13.35,
       "tp1_hit": false,
       "created_at": 1796025951.8426008,
-      "last_checked_ms": 1796940900000
+      "last_checked_ms": 1796958840000
     },
     "SOXS/USDT:USDT": {
       "side": "LONG",
@@ -22434,7 +22434,7 @@
       "win_tp2_u": 22.055807824852998,
       "tp1_hit": false,
       "created_at": 1796026257.5601525,
-      "last_checked_ms": 1796923260000
+      "last_checked_ms": 1796941200000
     },
     "LPT/USDT:USDT": {
       "side": "LONG",
@@ -22449,7 +22449,7 @@
       "win_tp2_u": 13.35,
       "tp1_hit": false,
       "created_at": 1796027468.6683793,
-      "last_checked_ms": 1796041260000
+      "last_checked_ms": 1796041320000
     },
     "ONDO/USDT:USDT": {
       "side": "LONG",
@@ -22464,7 +22464,7 @@
       "win_tp2_u": 13.35,
       "tp1_hit": false,
       "created_at": 1796028346.7996125,
-      "last_checked_ms": 1796041260000
+      "last_checked_ms": 1796041320000
     },
     "FARTCOIN/USDT:USDT": {
       "side": "LONG",
@@ -22479,7 +22479,7 @@
       "win_tp2_u": 13.35,
       "tp1_hit": false,
       "created_at": 1796029851.3180735,
-      "last_checked_ms": 1796041260000
+      "last_checked_ms": 1796041320000
     },
     "PENGU/USDT:USDT": {
       "side": "LONG",
@@ -22494,7 +22494,7 @@
       "win_tp2_u": 13.35,
       "tp1_hit": false,
       "created_at": 1796030458.9436522,
-      "last_checked_ms": 1796041200000
+      "last_checked_ms": 1796041320000
     },
     "DGAI/USDT:USDT": {
       "side": "LONG",
@@ -22509,7 +22509,7 @@
       "win_tp2_u": 33.6,
       "tp1_hit": false,
       "created_at": 1796030739.4465435,
-      "last_checked_ms": 1796041260000
+      "last_checked_ms": 1796041320000
     },
     "YB/USDT:USDT": {
       "side": "SHORT",
@@ -22524,7 +22524,7 @@
       "win_tp2_u": 27.689196639537972,
       "tp1_hit": false,
       "created_at": 1796033143.6372838,
-      "last_checked_ms": 1796041260000
+      "last_checked_ms": 1796041320000
     },
     "MANTRA/USDT:USDT": {
       "side": "LONG",
@@ -22539,7 +22539,7 @@
       "win_tp2_u": 22.393284365162554,
       "tp1_hit": false,
       "created_at": 1796033450.4576306,
-      "last_checked_ms": 1796041260000
+      "last_checked_ms": 1796041320000
     },
     "TOYOTASTOCK/USDT:USDT": {
       "side": "LONG",
@@ -22554,7 +22554,7 @@
       "win_tp2_u": 13.35,
       "tp1_hit": false,
       "created_at": 1796033450.4576306,
-      "last_checked_ms": 1796499900000
+      "last_checked_ms": 1796517840000
     },
     "S/USDT:USDT": {
       "side": "LONG",
@@ -22569,7 +22569,7 @@
       "win_tp2_u": 13.35,
       "tp1_hit": false,
       "created_at": 1796033450.4576306,
-      "last_checked_ms": 1796041260000
+      "last_checked_ms": 1796041320000
     },
     "GRT/USDT:USDT": {
       "side": "LONG",
@@ -22584,7 +22584,7 @@
       "win_tp2_u": 13.35,
       "tp1_hit": false,
       "created_at": 1796033753.606351,
-      "last_checked_ms": 1796041260000
+      "last_checked_ms": 1796041320000
     },
     "TIA/USDT:USDT": {
       "side": "LONG",
@@ -22599,7 +22599,7 @@
       "win_tp2_u": 13.35,
       "tp1_hit": false,
       "created_at": 1796034056.381645,
-      "last_checked_ms": 1796041260000
+      "last_checked_ms": 1796041320000
     },
     "PNUT/USDT:USDT": {
       "side": "LONG",
@@ -22614,7 +22614,7 @@
       "win_tp2_u": 13.35,
       "tp1_hit": false,
       "created_at": 1796034056.381645,
-      "last_checked_ms": 1796041260000
+      "last_checked_ms": 1796041320000
     },
     "IDOL/USDT:USDT": {
       "side": "LONG",
@@ -22629,7 +22629,7 @@
       "win_tp2_u": 33.6,
       "tp1_hit": false,
       "created_at": 1796034354.7640371,
-      "last_checked_ms": 1796041260000
+      "last_checked_ms": 1796041320000
     },
     "WIF/USDT:USDT": {
       "side": "LONG",
@@ -22644,7 +22644,7 @@
       "win_tp2_u": 20.339327062228588,
       "tp1_hit": false,
       "created_at": 1796035258.3786736,
-      "last_checked_ms": 1796041260000
+      "last_checked_ms": 1796041320000
     },
     "CASHCAT/USDT:USDT": {
       "side": "SHORT",
@@ -22659,7 +22659,7 @@
       "win_tp2_u": 28.21207266595125,
       "tp1_hit": true,
       "created_at": 1796035550.3133407,
-      "last_checked_ms": 1796041260000
+      "last_checked_ms": 1796041320000
     },
     "COAI/USDT:USDT": {
       "side": "LONG",
@@ -22674,7 +22674,7 @@
       "win_tp2_u": 29.636859876195814,
       "tp1_hit": false,
       "created_at": 1796036149.4326832,
-      "last_checked_ms": 1796041260000
+      "last_checked_ms": 1796041320000
     },
     "NIGHT/USDT:USDT": {
       "side": "LONG",
@@ -22689,7 +22689,7 @@
       "win_tp2_u": 28.867410542516282,
       "tp1_hit": false,
       "created_at": 1796036469.4002528,
-      "last_checked_ms": 1796041260000
+      "last_checked_ms": 1796041320000
     },
     "UVXY/USDT:USDT": {
       "side": "LONG",
@@ -22704,7 +22704,7 @@
       "win_tp2_u": 13.35,
       "tp1_hit": false,
       "created_at": 1796036740.03396,
-      "last_checked_ms": 1796305860000
+      "last_checked_ms": 1796323800000
     },
     "CHZ/USDT:USDT": {
       "side": "LONG",
@@ -22719,7 +22719,7 @@
       "win_tp2_u": 13.35,
       "tp1_hit": false,
       "created_at": 1796037649.9933062,
-      "last_checked_ms": 1796041260000
+      "last_checked_ms": 1796041320000
     },
     "RUNE/USDT:USDT": {
       "side": "LONG",
@@ -22734,7 +22734,7 @@
       "win_tp2_u": 16.161809573908485,
       "tp1_hit": false,
       "created_at": 1796037649.9933062,
-      "last_checked_ms": 1796041260000
+      "last_checked_ms": 1796041320000
     },
     "SIREN/USDT:USDT": {
       "side": "LONG",
@@ -22749,7 +22749,7 @@
       "win_tp2_u": 22.681923682140138,
       "tp1_hit": false,
       "created_at": 1796038259.5923948,
-      "last_checked_ms": 1796041260000
+      "last_checked_ms": 1796041320000
     },
     "MYX/USDT:USDT": {
       "side": "LONG",
@@ -22764,7 +22764,7 @@
       "win_tp2_u": 19.97222372697724,
       "tp1_hit": false,
       "created_at": 1796038259.5923948,
-      "last_checked_ms": 1796041200000
+      "last_checked_ms": 1796041320000
     },
     "ROBINHOOD/USDT:USDT": {
       "side": "LONG",
@@ -22779,7 +22779,7 @@
       "win_tp2_u": 13.35,
       "tp1_hit": false,
       "created_at": 1796039149.6390789,
-      "last_checked_ms": 1796164740000
+      "last_checked_ms": 1796182680000
     },
     "MRVLSTOCK/USDT:USDT": {
       "side": "LONG",
@@ -22794,7 +22794,7 @@
       "win_tp2_u": 13.35,
       "tp1_hit": false,
       "created_at": 1796039149.6390789,
-      "last_checked_ms": 1796164740000
+      "last_checked_ms": 1796182680000
     },
     "SHAZSTOCK/USDT:USDT": {
       "side": "LONG",
@@ -22809,7 +22809,7 @@
       "win_tp2_u": 24.248665048543675,
       "tp1_hit": false,
       "created_at": 1796039743.6107779,
-      "last_checked_ms": 1796129460000
+      "last_checked_ms": 1796147400000
     },
     "QQQSTOCK/USDT:USDT": {
       "side": "LONG",
@@ -22824,7 +22824,7 @@
       "win_tp2_u": 13.35,
       "tp1_hit": false,
       "created_at": 1796040078.1650167,
-      "last_checked_ms": 1796111880000
+      "last_checked_ms": 1796129820000
     },
     "SYRUP/USDT:USDT": {
       "side": "LONG",
@@ -22839,7 +22839,7 @@
       "win_tp2_u": 33.6,
       "tp1_hit": false,
       "created_at": 1796040078.1650167,
-      "last_checked_ms": 1796041260000
+      "last_checked_ms": 1796041320000
     },
     "EGLD/USDT:USDT": {
       "side": "LONG",
@@ -22854,7 +22854,7 @@
       "win_tp2_u": 15.839179954441887,
       "tp1_hit": false,
       "created_at": 1796040344.5730155,
-      "last_checked_ms": 1796041260000
+      "last_checked_ms": 1796041320000
     },
     "HANA/USDT:USDT": {
       "side": "LONG",
@@ -22869,7 +22869,7 @@
       "win_tp2_u": 31.221838371375593,
       "tp1_hit": false,
       "created_at": 1796040663.3862393,
-      "last_checked_ms": 1796041260000
+      "last_checked_ms": 1796041320000
     },
     "YGG/USDT:USDT": {
       "side": "LONG",
@@ -22884,7 +22884,7 @@
       "win_tp2_u": 13.35,
       "tp1_hit": false,
       "created_at": 1796041254.12414,
-      "last_checked_ms": 1796041254124
+      "last_checked_ms": 1796041320000
     },
     "EWY/USDT:USDT": {
       "side": "LONG",
@@ -22899,7 +22899,7 @@
       "win_tp2_u": 13.35,
       "tp1_hit": false,
       "created_at": 1796041254.12414,
-      "last_checked_ms": 1796041254124
+      "last_checked_ms": 1796059200000
     },
     "AXTISTOCK/USDT:USDT": {
       "side": "LONG",
@@ -22914,7 +22914,22 @@
       "win_tp2_u": 13.35,
       "tp1_hit": false,
       "created_at": 1796041254.12414,
-      "last_checked_ms": 1796041254124
+      "last_checked_ms": 1796059200000
+    },
+    "SAMSUNGSTOCK/USDT:USDT": {
+      "side": "LONG",
+      "symbol": "SAMSUNGSTOCK/USDT:USDT",
+      "mexc_pair": "SAMSUNGSTOCK_USDT",
+      "entry": 143.09,
+      "sl": 140.51438,
+      "tp1": 149.52905000000004,
+      "tp2": 155.96810000000008,
+      "loss_u": 2.8499999999999996,
+      "win_tp1_u": 6.6,
+      "win_tp2_u": 13.35,
+      "tp1_hit": false,
+      "created_at": 1796041345.0967393,
+      "last_checked_ms": 1796041345096
     }
   },
   "last_daily_report_date": "",
@@ -22930,8 +22945,8 @@
   },
   "daily_stats": {
     "date": "2026-11-30",
-    "long_sent": 543,
-    "short_sent": 9,
+    "long_sent": 546,
+    "short_sent": 10,
     "wins": 3,
     "losses": 78,
     "net_pnl_u": -264.02,
@@ -22941,408 +22956,408 @@
         "count": 8,
         "first_time": "02:01",
         "first_entry": 0.1118,
-        "latest_price": 0.1214,
-        "dir_pnl_pct": 8.59
+        "latest_price": 0.1212,
+        "dir_pnl_pct": 8.41
       },
       "DGAIUSDT": {
         "side": "LONG",
         "count": 3,
         "first_time": "02:01",
         "first_entry": 0.8557,
-        "latest_price": 0.8399,
-        "dir_pnl_pct": -1.85
+        "latest_price": 0.8394,
+        "dir_pnl_pct": -1.9
       },
       "AXISUSDT": {
         "side": "LONG",
         "count": 2,
         "first_time": "02:01",
         "first_entry": 0.06854,
-        "latest_price": 0.06795,
-        "dir_pnl_pct": -0.86
+        "latest_price": 0.06791,
+        "dir_pnl_pct": -0.92
       },
       "JTOUSDT": {
         "side": "LONG",
         "count": 1,
         "first_time": "02:01",
         "first_entry": 0.2253,
-        "latest_price": 0.2262,
-        "dir_pnl_pct": 0.4
+        "latest_price": 0.2258,
+        "dir_pnl_pct": 0.22
       },
       "SLXUSDT": {
         "side": "LONG",
         "count": 1,
         "first_time": "02:05",
         "first_entry": 0.03087,
-        "latest_price": 0.02972,
-        "dir_pnl_pct": -3.73
+        "latest_price": 0.0297,
+        "dir_pnl_pct": -3.79
       },
       "ICNTUSDT": {
         "side": "LONG",
         "count": 9,
         "first_time": "02:05",
         "first_entry": 0.3229,
-        "latest_price": 0.3634,
-        "dir_pnl_pct": 12.54
+        "latest_price": 0.3654,
+        "dir_pnl_pct": 13.16
       },
       "AGTUSDT": {
         "side": "LONG",
         "count": 3,
         "first_time": "02:10",
         "first_entry": 0.01482,
-        "latest_price": 0.01365,
-        "dir_pnl_pct": -7.89
+        "latest_price": 0.01366,
+        "dir_pnl_pct": -7.83
       },
       "LDOUSDT": {
         "side": "LONG",
         "count": 3,
         "first_time": "02:15",
         "first_entry": 0.2376,
-        "latest_price": 0.2337,
-        "dir_pnl_pct": -1.64
+        "latest_price": 0.2336,
+        "dir_pnl_pct": -1.68
       },
       "LITUSDT": {
         "side": "LONG",
         "count": 3,
         "first_time": "02:15",
         "first_entry": 2.8684,
-        "latest_price": 2.8171,
-        "dir_pnl_pct": -1.79
+        "latest_price": 2.8207,
+        "dir_pnl_pct": -1.66
       },
       "CFXUSDT": {
         "side": "LONG",
         "count": 3,
         "first_time": "02:15",
         "first_entry": 0.03378,
-        "latest_price": 0.03321,
-        "dir_pnl_pct": -1.69
+        "latest_price": 0.03319,
+        "dir_pnl_pct": -1.75
       },
       "JUPUSDT": {
         "side": "LONG",
         "count": 3,
         "first_time": "02:15",
         "first_entry": 0.2482,
-        "latest_price": 0.2416,
-        "dir_pnl_pct": -2.66
+        "latest_price": 0.2411,
+        "dir_pnl_pct": -2.86
       },
       "RUNEUSDT": {
         "side": "LONG",
         "count": 2,
         "first_time": "02:15",
         "first_entry": 0.5666,
-        "latest_price": 0.5656,
-        "dir_pnl_pct": -0.18
+        "latest_price": 0.5657,
+        "dir_pnl_pct": -0.16
       },
       "MSTUUSDT": {
         "side": "LONG",
         "count": 2,
         "first_time": "02:20",
         "first_entry": 9.83,
-        "latest_price": 9.08,
-        "dir_pnl_pct": -7.63
+        "latest_price": 9.1,
+        "dir_pnl_pct": -7.43
       },
       "FARTCOINUSDT": {
         "side": "LONG",
         "count": 3,
         "first_time": "02:21",
         "first_entry": 0.07862,
-        "latest_price": 0.07992,
-        "dir_pnl_pct": 1.65
+        "latest_price": 0.07987,
+        "dir_pnl_pct": 1.59
       },
       "MMTUSDT": {
         "side": "LONG",
         "count": 2,
         "first_time": "02:25",
         "first_entry": 0.141,
-        "latest_price": 0.1239,
-        "dir_pnl_pct": -12.13
+        "latest_price": 0.1238,
+        "dir_pnl_pct": -12.2
       },
       "SKHYNIXSTOCKUSDT": {
         "side": "LONG",
         "count": 2,
         "first_time": "02:31",
         "first_entry": 881.02,
-        "latest_price": 917.96,
-        "dir_pnl_pct": 4.19
+        "latest_price": 919.13,
+        "dir_pnl_pct": 4.33
       },
       "FILECOINUSDT": {
         "side": "LONG",
         "count": 1,
         "first_time": "02:31",
         "first_entry": 0.5213,
-        "latest_price": 0.5176,
-        "dir_pnl_pct": -0.71
+        "latest_price": 0.5173,
+        "dir_pnl_pct": -0.77
       },
       "USELESSUSDT": {
         "side": "LONG",
         "count": 8,
         "first_time": "02:31",
         "first_entry": 0.07249,
-        "latest_price": 0.07861,
-        "dir_pnl_pct": 8.44
+        "latest_price": 0.07854,
+        "dir_pnl_pct": 8.35
       },
       "PUMPFUNUSDT": {
         "side": "LONG",
         "count": 4,
         "first_time": "02:31",
         "first_entry": 0.002708,
-        "latest_price": 0.002643,
-        "dir_pnl_pct": -2.4
+        "latest_price": 0.00264,
+        "dir_pnl_pct": -2.51
       },
       "INJUSDT": {
         "side": "LONG",
         "count": 3,
         "first_time": "02:31",
         "first_entry": 6.184,
-        "latest_price": 5.854,
-        "dir_pnl_pct": -5.34
+        "latest_price": 5.848,
+        "dir_pnl_pct": -5.43
       },
       "BTWUSDT": {
         "side": "LONG",
         "count": 1,
         "first_time": "02:35",
         "first_entry": 1.4438,
-        "latest_price": 1.5834,
-        "dir_pnl_pct": 9.67
+        "latest_price": 1.5952,
+        "dir_pnl_pct": 10.49
       },
       "MINAUSDT": {
         "side": "LONG",
         "count": 2,
         "first_time": "02:35",
         "first_entry": 0.04064,
-        "latest_price": 0.04093,
-        "dir_pnl_pct": 0.71
+        "latest_price": 0.04088,
+        "dir_pnl_pct": 0.59
       },
       "METUSDT": {
         "side": "LONG",
         "count": 1,
         "first_time": "02:41",
         "first_entry": 0.1632,
-        "latest_price": 0.1588,
-        "dir_pnl_pct": -2.7
+        "latest_price": 0.1586,
+        "dir_pnl_pct": -2.82
       },
       "AVGOSTOCKUSDT": {
         "side": "LONG",
         "count": 6,
         "first_time": "02:45",
         "first_entry": 317.88,
-        "latest_price": 319.92,
-        "dir_pnl_pct": 0.64
+        "latest_price": 320.03,
+        "dir_pnl_pct": 0.68
       },
       "GRASSUSDT": {
         "side": "LONG",
         "count": 2,
         "first_time": "02:50",
         "first_entry": 0.3544,
-        "latest_price": 0.3615,
-        "dir_pnl_pct": 2.0
+        "latest_price": 0.3611,
+        "dir_pnl_pct": 1.89
       },
       "THETAUSDT": {
         "side": "LONG",
         "count": 1,
         "first_time": "02:50",
         "first_entry": 0.1314,
-        "latest_price": 0.1313,
-        "dir_pnl_pct": -0.08
+        "latest_price": 0.1311,
+        "dir_pnl_pct": -0.23
       },
       "ESPUSDT": {
         "side": "LONG",
         "count": 3,
         "first_time": "02:50",
         "first_entry": 0.07149,
-        "latest_price": 0.07502,
-        "dir_pnl_pct": 4.94
+        "latest_price": 0.07494,
+        "dir_pnl_pct": 4.83
       },
       "SNXXUSDT": {
         "side": "LONG",
         "count": 12,
         "first_time": "02:55",
         "first_entry": 2.102,
-        "latest_price": 2.176,
-        "dir_pnl_pct": 3.52
+        "latest_price": 2.189,
+        "dir_pnl_pct": 4.14
       },
       "ETHFIUSDT": {
         "side": "LONG",
         "count": 1,
         "first_time": "02:55",
         "first_entry": 0.4194,
-        "latest_price": 0.4156,
-        "dir_pnl_pct": -0.91
+        "latest_price": 0.4147,
+        "dir_pnl_pct": -1.12
       },
       "COAIUSDT": {
         "side": "LONG",
         "count": 4,
         "first_time": "02:55",
         "first_entry": 0.1735,
-        "latest_price": 0.1751,
-        "dir_pnl_pct": 0.92
+        "latest_price": 0.1754,
+        "dir_pnl_pct": 1.1
       },
       "HIVEUSDT": {
         "side": "LONG",
         "count": 2,
         "first_time": "03:01",
         "first_entry": 0.03415,
-        "latest_price": 0.03382,
-        "dir_pnl_pct": -0.97
+        "latest_price": 0.03381,
+        "dir_pnl_pct": -1.0
       },
       "GPSUSDT": {
         "side": "LONG",
         "count": 5,
         "first_time": "03:01",
         "first_entry": 0.008564,
-        "latest_price": 0.008526,
-        "dir_pnl_pct": -0.44
+        "latest_price": 0.008522,
+        "dir_pnl_pct": -0.49
       },
       "ANTHROPICUSDT": {
         "side": "LONG",
         "count": 10,
         "first_time": "03:05",
         "first_entry": 93.41,
-        "latest_price": 95.49,
-        "dir_pnl_pct": 2.23
+        "latest_price": 95.9,
+        "dir_pnl_pct": 2.67
       },
       "SEIUSDT": {
         "side": "LONG",
         "count": 1,
         "first_time": "03:10",
         "first_entry": 0.03786,
-        "latest_price": 0.03628,
-        "dir_pnl_pct": -4.17
+        "latest_price": 0.03625,
+        "dir_pnl_pct": -4.25
       },
       "BBUSDT": {
         "side": "LONG",
         "count": 2,
         "first_time": "03:10",
         "first_entry": 0.004953,
-        "latest_price": 0.00492,
-        "dir_pnl_pct": -0.67
+        "latest_price": 0.004921,
+        "dir_pnl_pct": -0.65
       },
       "BERAUSDT": {
         "side": "LONG",
         "count": 1,
         "first_time": "03:10",
         "first_entry": 0.0724,
-        "latest_price": 0.0737,
-        "dir_pnl_pct": 1.8
+        "latest_price": 0.0734,
+        "dir_pnl_pct": 1.38
       },
       "XPLUSDT": {
         "side": "LONG",
         "count": 3,
         "first_time": "03:11",
         "first_entry": 0.04648,
-        "latest_price": 0.04575,
-        "dir_pnl_pct": -1.57
+        "latest_price": 0.04573,
+        "dir_pnl_pct": -1.61
       },
       "XAUUSDT": {
         "side": "LONG",
         "count": 1,
         "first_time": "03:25",
         "first_entry": 3680.7,
-        "latest_price": 3651.28,
-        "dir_pnl_pct": -0.8
+        "latest_price": 3655.25,
+        "dir_pnl_pct": -0.69
       },
       "BULLAUSDT": {
         "side": "LONG",
         "count": 1,
         "first_time": "03:26",
         "first_entry": 0.0569,
-        "latest_price": 0.05111,
-        "dir_pnl_pct": -10.18
+        "latest_price": 0.05158,
+        "dir_pnl_pct": -9.35
       },
       "QQQSTOCKUSDT": {
         "side": "LONG",
         "count": 4,
         "first_time": "03:31",
         "first_entry": 657.85,
-        "latest_price": 656.48,
-        "dir_pnl_pct": -0.21
+        "latest_price": 656.68,
+        "dir_pnl_pct": -0.18
       },
       "XLVUSDT": {
         "side": "LONG",
         "count": 1,
         "first_time": "03:31",
         "first_entry": 184.22,
-        "latest_price": 183.46,
-        "dir_pnl_pct": -0.41
+        "latest_price": 183.45,
+        "dir_pnl_pct": -0.42
       },
       "RAMUSDT": {
         "side": "LONG",
-        "count": 2,
+        "count": 3,
         "first_time": "03:40",
         "first_entry": 4.635,
-        "latest_price": 4.872,
-        "dir_pnl_pct": 5.11
+        "latest_price": 4.883,
+        "dir_pnl_pct": 5.35
       },
       "MEGAUSDT": {
         "side": "LONG",
         "count": 2,
         "first_time": "03:41",
         "first_entry": 0.0381,
-        "latest_price": 0.0376,
-        "dir_pnl_pct": -1.31
+        "latest_price": 0.03758,
+        "dir_pnl_pct": -1.36
       },
       "PEPEUSDT": {
         "side": "LONG",
         "count": 4,
         "first_time": "03:41",
         "first_entry": 3.531e-06,
-        "latest_price": 3.4792e-06,
-        "dir_pnl_pct": -1.47
+        "latest_price": 3.4724e-06,
+        "dir_pnl_pct": -1.66
       },
       "INTCSTOCKUSDT": {
         "side": "LONG",
         "count": 3,
         "first_time": "03:51",
         "first_entry": 58.52,
-        "latest_price": 58.33,
-        "dir_pnl_pct": -0.32
+        "latest_price": 58.37,
+        "dir_pnl_pct": -0.26
       },
       "RENDERUSDT": {
         "side": "LONG",
         "count": 3,
         "first_time": "03:55",
         "first_entry": 1.326,
-        "latest_price": 1.276,
-        "dir_pnl_pct": -3.77
+        "latest_price": 1.274,
+        "dir_pnl_pct": -3.92
       },
       "EWYUSDT": {
         "side": "LONG",
         "count": 12,
         "first_time": "03:55",
         "first_entry": 141.23,
-        "latest_price": 143.13,
-        "dir_pnl_pct": 1.34
+        "latest_price": 143.24,
+        "dir_pnl_pct": 1.42
       },
       "FOGOUSDT": {
         "side": "LONG",
         "count": 8,
         "first_time": "03:55",
         "first_entry": 0.001599,
-        "latest_price": 0.001588,
-        "dir_pnl_pct": -0.69
+        "latest_price": 0.001579,
+        "dir_pnl_pct": -1.25
       },
       "MUUUSDT": {
         "side": "LONG",
         "count": 8,
         "first_time": "03:55",
         "first_entry": 11.67,
-        "latest_price": 11.72,
-        "dir_pnl_pct": 0.43
+        "latest_price": 11.73,
+        "dir_pnl_pct": 0.51
       },
       "MOODENGUSDT": {
         "side": "LONG",
         "count": 5,
         "first_time": "03:55",
         "first_entry": 0.02864,
-        "latest_price": 0.02853,
-        "dir_pnl_pct": -0.38
+        "latest_price": 0.02852,
+        "dir_pnl_pct": -0.42
       },
       "EGLDUSDT": {
         "side": "LONG",
         "count": 2,
         "first_time": "04:01",
         "first_entry": 2.209,
-        "latest_price": 2.192,
-        "dir_pnl_pct": -0.77
+        "latest_price": 2.191,
+        "dir_pnl_pct": -0.81
       },
       "WIFUSDT": {
         "side": "LONG",
@@ -23357,120 +23372,120 @@
         "count": 14,
         "first_time": "04:05",
         "first_entry": 6.778,
-        "latest_price": 7.019,
-        "dir_pnl_pct": 3.56
+        "latest_price": 7.035,
+        "dir_pnl_pct": 3.79
       },
       "FLOWUSDT": {
         "side": "LONG",
         "count": 3,
         "first_time": "04:11",
         "first_entry": 0.01387,
-        "latest_price": 0.0143,
-        "dir_pnl_pct": 3.1
+        "latest_price": 0.01429,
+        "dir_pnl_pct": 3.03
       },
       "PROMUSDT": {
         "side": "LONG",
         "count": 1,
         "first_time": "04:11",
         "first_entry": 4.629,
-        "latest_price": 4.55,
-        "dir_pnl_pct": -1.71
+        "latest_price": 4.539,
+        "dir_pnl_pct": -1.94
       },
       "CAPUSDT": {
         "side": "LONG",
         "count": 4,
         "first_time": "04:16",
         "first_entry": 0.09117,
-        "latest_price": 0.08593,
-        "dir_pnl_pct": -5.75
+        "latest_price": 0.0859,
+        "dir_pnl_pct": -5.78
       },
       "SOONNETWORKUSDT": {
         "side": "LONG",
         "count": 5,
         "first_time": "04:26",
         "first_entry": 0.245,
-        "latest_price": 0.2464,
-        "dir_pnl_pct": 0.57
+        "latest_price": 0.2463,
+        "dir_pnl_pct": 0.53
       },
       "SPACEUSDT": {
         "side": "LONG",
         "count": 5,
         "first_time": "04:31",
         "first_entry": 0.005391,
-        "latest_price": 0.00487,
-        "dir_pnl_pct": -9.66
+        "latest_price": 0.004976,
+        "dir_pnl_pct": -7.7
       },
       "ENAUSDT": {
         "side": "LONG",
         "count": 4,
         "first_time": "04:31",
         "first_entry": 0.10065,
-        "latest_price": 0.09966,
-        "dir_pnl_pct": -0.98
+        "latest_price": 0.09957,
+        "dir_pnl_pct": -1.07
       },
       "IDOLUSDT": {
         "side": "LONG",
         "count": 6,
         "first_time": "04:46",
         "first_entry": 0.023835,
-        "latest_price": 0.024521,
-        "dir_pnl_pct": 2.88
+        "latest_price": 0.024826,
+        "dir_pnl_pct": 4.16
       },
       "EDGEUSDT": {
         "side": "LONG",
         "count": 1,
         "first_time": "05:11",
         "first_entry": 0.2338,
-        "latest_price": 0.2456,
-        "dir_pnl_pct": 5.05
+        "latest_price": 0.245,
+        "dir_pnl_pct": 4.79
       },
       "WLFIUSDT": {
         "side": "LONG",
         "count": 2,
         "first_time": "05:11",
         "first_entry": 0.01601,
-        "latest_price": 0.01342,
-        "dir_pnl_pct": -16.18
+        "latest_price": 0.0134,
+        "dir_pnl_pct": -16.3
       },
       "SILVERUSDT": {
         "side": "LONG",
         "count": 1,
         "first_time": "05:21",
         "first_entry": 44.22,
-        "latest_price": 43.74,
-        "dir_pnl_pct": -1.09
+        "latest_price": 43.8,
+        "dir_pnl_pct": -0.95
       },
       "SOXSUSDT": {
         "side": "LONG",
         "count": 8,
         "first_time": "05:45",
         "first_entry": 51.27,
-        "latest_price": 49.74,
-        "dir_pnl_pct": -2.98
+        "latest_price": 49.62,
+        "dir_pnl_pct": -3.22
       },
       "AMDSTOCKUSDT": {
         "side": "LONG",
         "count": 4,
         "first_time": "05:51",
         "first_entry": 430.07,
-        "latest_price": 435.53,
-        "dir_pnl_pct": 1.27
+        "latest_price": 435.89,
+        "dir_pnl_pct": 1.35
       },
       "ROBOUSDT": {
         "side": "SHORT",
         "count": 1,
         "first_time": "06:01",
         "first_entry": 0.004168,
-        "latest_price": 0.003312,
-        "dir_pnl_pct": 20.54
+        "latest_price": 0.003317,
+        "dir_pnl_pct": 20.42
       },
       "UVXYUSDT": {
         "side": "LONG",
         "count": 2,
         "first_time": "07:01",
         "first_entry": 23.03,
-        "latest_price": 22.53,
-        "dir_pnl_pct": -2.17
+        "latest_price": 22.52,
+        "dir_pnl_pct": -2.21
       },
       "HAEDALUSDT": {
         "side": "LONG",
@@ -23485,111 +23500,111 @@
         "count": 5,
         "first_time": "07:35",
         "first_entry": 0.0003134,
-        "latest_price": 0.0003255,
-        "dir_pnl_pct": 3.86
+        "latest_price": 0.0003257,
+        "dir_pnl_pct": 3.92
       },
       "ETCUSDT": {
         "side": "LONG",
         "count": 2,
         "first_time": "07:35",
         "first_entry": 5.694,
-        "latest_price": 5.715,
-        "dir_pnl_pct": 0.37
+        "latest_price": 5.711,
+        "dir_pnl_pct": 0.3
       },
       "ARBUSDT": {
         "side": "LONG",
         "count": 3,
         "first_time": "07:41",
         "first_entry": 0.10967,
-        "latest_price": 0.10836,
-        "dir_pnl_pct": -1.19
+        "latest_price": 0.10821,
+        "dir_pnl_pct": -1.33
       },
       "SMTCSTOCKUSDT": {
         "side": "LONG",
         "count": 7,
         "first_time": "07:41",
         "first_entry": 97.01,
-        "latest_price": 100.81,
-        "dir_pnl_pct": 3.92
+        "latest_price": 100.59,
+        "dir_pnl_pct": 3.69
       },
       "KNTQUSDT": {
         "side": "SHORT",
         "count": 1,
         "first_time": "15:26",
         "first_entry": 0.2478,
-        "latest_price": 0.2315,
-        "dir_pnl_pct": 6.58
+        "latest_price": 0.2312,
+        "dir_pnl_pct": 6.7
       },
       "AEROUSDT": {
         "side": "LONG",
         "count": 3,
         "first_time": "07:41",
         "first_entry": 0.378,
-        "latest_price": 0.3776,
-        "dir_pnl_pct": -0.11
+        "latest_price": 0.3774,
+        "dir_pnl_pct": -0.16
       },
       "SKYAIUSDT": {
         "side": "LONG",
         "count": 3,
         "first_time": "07:46",
         "first_entry": 0.03374,
-        "latest_price": 0.03459,
-        "dir_pnl_pct": 2.52
+        "latest_price": 0.03463,
+        "dir_pnl_pct": 2.64
       },
       "TESLAUSDT": {
         "side": "LONG",
         "count": 5,
         "first_time": "07:55",
         "first_entry": 404.88,
-        "latest_price": 411.35,
-        "dir_pnl_pct": 1.6
+        "latest_price": 412.06,
+        "dir_pnl_pct": 1.77
       },
       "1000000MOGUSDT": {
         "side": "LONG",
         "count": 2,
         "first_time": "07:56",
         "first_entry": 0.0813,
-        "latest_price": 0.0823,
-        "dir_pnl_pct": 1.23
+        "latest_price": 0.0822,
+        "dir_pnl_pct": 1.11
       },
       "PEOPLEUSDT": {
         "side": "LONG",
         "count": 5,
         "first_time": "07:56",
         "first_entry": 0.004775,
-        "latest_price": 0.005,
-        "dir_pnl_pct": 4.71
+        "latest_price": 0.004993,
+        "dir_pnl_pct": 4.57
       },
       "EIGENUSDT": {
         "side": "LONG",
         "count": 2,
         "first_time": "07:56",
         "first_entry": 0.1016,
-        "latest_price": 0.0996,
-        "dir_pnl_pct": -1.97
+        "latest_price": 0.0995,
+        "dir_pnl_pct": -2.07
       },
       "APRUSDT": {
         "side": "LONG",
         "count": 4,
         "first_time": "07:56",
         "first_entry": 0.02702,
-        "latest_price": 0.02965,
-        "dir_pnl_pct": 9.73
+        "latest_price": 0.02961,
+        "dir_pnl_pct": 9.59
       },
       "MVLLUSDT": {
         "side": "LONG",
         "count": 1,
         "first_time": "08:01",
         "first_entry": 8.134,
-        "latest_price": 8.28,
-        "dir_pnl_pct": 1.79
+        "latest_price": 8.301,
+        "dir_pnl_pct": 2.05
       },
       "KOSPIUSDT": {
         "side": "LONG",
         "count": 1,
         "first_time": "08:01",
         "first_entry": 5025.11,
-        "latest_price": 5192.24,
+        "latest_price": 5192.28,
         "dir_pnl_pct": 3.33
       },
       "CRWVSTOCKUSDT": {
@@ -23597,40 +23612,40 @@
         "count": 4,
         "first_time": "08:01",
         "first_entry": 44.76,
-        "latest_price": 44.55,
-        "dir_pnl_pct": -0.47
+        "latest_price": 44.62,
+        "dir_pnl_pct": -0.31
       },
       "AXTISTOCKUSDT": {
         "side": "LONG",
         "count": 3,
         "first_time": "08:05",
         "first_entry": 37.24,
-        "latest_price": 38.56,
-        "dir_pnl_pct": 3.46
+        "latest_price": 38.61,
+        "dir_pnl_pct": 3.68
       },
       "CASHCATUSDT": {
         "side": "SHORT",
         "count": 4,
         "first_time": "11:46",
         "first_entry": 0.05436,
-        "latest_price": 0.05857,
-        "dir_pnl_pct": -7.74
+        "latest_price": 0.05817,
+        "dir_pnl_pct": -7.01
       },
       "METASTOCKUSDT": {
         "side": "LONG",
         "count": 1,
         "first_time": "08:06",
         "first_entry": 631.32,
-        "latest_price": 634.16,
-        "dir_pnl_pct": 0.45
+        "latest_price": 634.38,
+        "dir_pnl_pct": 0.48
       },
       "SPYUSDT": {
         "side": "LONG",
         "count": 3,
         "first_time": "08:11",
         "first_entry": 733.32,
-        "latest_price": 732.07,
-        "dir_pnl_pct": -0.17
+        "latest_price": 732.28,
+        "dir_pnl_pct": -0.14
       },
       "RAREUSDT": {
         "side": "LONG",
@@ -23645,64 +23660,64 @@
         "count": 7,
         "first_time": "08:16",
         "first_entry": 1.877,
-        "latest_price": 1.984,
-        "dir_pnl_pct": 5.7
+        "latest_price": 1.989,
+        "dir_pnl_pct": 5.97
       },
       "SAMSUNGSTOCKUSDT": {
         "side": "LONG",
-        "count": 7,
+        "count": 8,
         "first_time": "08:16",
         "first_entry": 138.76,
-        "latest_price": 142.88,
-        "dir_pnl_pct": 2.97
+        "latest_price": 143.09,
+        "dir_pnl_pct": 3.08
       },
       "PYTHUSDT": {
         "side": "LONG",
         "count": 4,
         "first_time": "08:21",
         "first_entry": 0.04579,
-        "latest_price": 0.04453,
-        "dir_pnl_pct": -2.75
+        "latest_price": 0.04447,
+        "dir_pnl_pct": -2.88
       },
       "VVVUSDT": {
         "side": "LONG",
         "count": 1,
         "first_time": "08:21",
         "first_entry": 25.721,
-        "latest_price": 24.874,
-        "dir_pnl_pct": -3.29
+        "latest_price": 24.844,
+        "dir_pnl_pct": -3.41
       },
       "SUSDT": {
         "side": "LONG",
         "count": 2,
         "first_time": "08:21",
         "first_entry": 0.02686,
-        "latest_price": 0.02708,
-        "dir_pnl_pct": 0.82
+        "latest_price": 0.02707,
+        "dir_pnl_pct": 0.78
       },
       "TQQQUSDT": {
         "side": "LONG",
         "count": 5,
         "first_time": "08:26",
         "first_entry": 49.9,
-        "latest_price": 49.97,
-        "dir_pnl_pct": 0.14
+        "latest_price": 50.0,
+        "dir_pnl_pct": 0.2
       },
       "SENTUSDT": {
         "side": "LONG",
         "count": 2,
         "first_time": "08:31",
         "first_entry": 0.02438,
-        "latest_price": 0.02404,
-        "dir_pnl_pct": -1.39
+        "latest_price": 0.02402,
+        "dir_pnl_pct": -1.48
       },
       "MUSTOCKUSDT": {
         "side": "LONG",
         "count": 2,
         "first_time": "08:31",
         "first_entry": 669.95,
-        "latest_price": 674.35,
-        "dir_pnl_pct": 0.66
+        "latest_price": 674.7,
+        "dir_pnl_pct": 0.71
       },
       "BUSDT": {
         "side": "LONG",
@@ -23717,48 +23732,48 @@
         "count": 7,
         "first_time": "09:01",
         "first_entry": 39.19,
-        "latest_price": 40.22,
-        "dir_pnl_pct": 2.63
+        "latest_price": 40.25,
+        "dir_pnl_pct": 2.7
       },
       "ROBINHOODUSDT": {
         "side": "LONG",
         "count": 5,
         "first_time": "09:01",
         "first_entry": 68.99,
-        "latest_price": 67.5,
-        "dir_pnl_pct": -2.16
+        "latest_price": 67.51,
+        "dir_pnl_pct": -2.15
       },
       "MARSCOINUSDT": {
         "side": "LONG",
         "count": 4,
         "first_time": "09:01",
         "first_entry": 0.03105,
-        "latest_price": 0.03299,
-        "dir_pnl_pct": 6.25
+        "latest_price": 0.03296,
+        "dir_pnl_pct": 6.15
       },
       "MSFTSTOCKUSDT": {
         "side": "LONG",
         "count": 1,
         "first_time": "09:06",
         "first_entry": 495.82,
-        "latest_price": 492.47,
-        "dir_pnl_pct": -0.68
+        "latest_price": 492.5,
+        "dir_pnl_pct": -0.67
       },
       "SOXLUSDT": {
         "side": "LONG",
         "count": 2,
         "first_time": "09:06",
         "first_entry": 39.16,
-        "latest_price": 39.15,
-        "dir_pnl_pct": -0.03
+        "latest_price": 39.25,
+        "dir_pnl_pct": 0.23
       },
       "SNDKSTOCKUSDT": {
         "side": "LONG",
         "count": 8,
         "first_time": "09:06",
         "first_entry": 90.8,
-        "latest_price": 91.15,
-        "dir_pnl_pct": 0.39
+        "latest_price": 91.5,
+        "dir_pnl_pct": 0.77
       },
       "OGNUSDT": {
         "side": "LONG",
@@ -23770,42 +23785,42 @@
       },
       "SKHYSTOCKUSDT": {
         "side": "LONG",
-        "count": 10,
+        "count": 11,
         "first_time": "09:11",
         "first_entry": 124.64,
-        "latest_price": 126.39,
-        "dir_pnl_pct": 1.4
+        "latest_price": 126.62,
+        "dir_pnl_pct": 1.54
       },
       "XPDUSDT": {
         "side": "LONG",
         "count": 1,
         "first_time": "09:11",
         "first_entry": 905.53,
-        "latest_price": 901.21,
-        "dir_pnl_pct": -0.48
+        "latest_price": 901.82,
+        "dir_pnl_pct": -0.41
       },
       "NVIDIAUSDT": {
         "side": "LONG",
         "count": 1,
         "first_time": "09:11",
         "first_entry": 152.15,
-        "latest_price": 147.44,
-        "dir_pnl_pct": -3.1
+        "latest_price": 147.7,
+        "dir_pnl_pct": -2.92
       },
       "TRUMPOFFICIALUSDT": {
         "side": "LONG",
         "count": 5,
         "first_time": "09:11",
         "first_entry": 0.702,
-        "latest_price": 0.71,
-        "dir_pnl_pct": 1.14
+        "latest_price": 0.709,
+        "dir_pnl_pct": 1.0
       },
       "MSCISTOCKUSDT": {
         "side": "LONG",
         "count": 2,
         "first_time": "09:16",
         "first_entry": 638.39,
-        "latest_price": 636.41,
+        "latest_price": 636.38,
         "dir_pnl_pct": -0.31
       },
       "JASMYUSDT": {
@@ -23818,58 +23833,58 @@
       },
       "YBUSDT": {
         "side": "SHORT",
-        "count": 2,
+        "count": 3,
         "first_time": "18:06",
         "first_entry": 0.07618,
-        "latest_price": 0.07337,
-        "dir_pnl_pct": 3.69
+        "latest_price": 0.07361,
+        "dir_pnl_pct": 1.48
       },
       "SQQQUSDT": {
         "side": "LONG",
         "count": 2,
         "first_time": "09:41",
         "first_entry": 44.94,
-        "latest_price": 44.79,
-        "dir_pnl_pct": -0.33
+        "latest_price": 44.77,
+        "dir_pnl_pct": -0.38
       },
       "UAIUSDT": {
         "side": "LONG",
         "count": 4,
         "first_time": "09:46",
         "first_entry": 0.02663,
-        "latest_price": 0.02806,
-        "dir_pnl_pct": 5.37
+        "latest_price": 0.02802,
+        "dir_pnl_pct": 5.22
       },
       "SYNUSDT": {
         "side": "LONG",
         "count": 1,
         "first_time": "09:51",
         "first_entry": 0.1064,
-        "latest_price": 0.1069,
-        "dir_pnl_pct": 0.47
+        "latest_price": 0.107,
+        "dir_pnl_pct": 0.56
       },
       "PLTRSTOCKUSDT": {
         "side": "LONG",
         "count": 2,
         "first_time": "09:56",
         "first_entry": 174.45,
-        "latest_price": 173.64,
-        "dir_pnl_pct": -0.46
+        "latest_price": 173.77,
+        "dir_pnl_pct": -0.39
       },
       "NILUSDT": {
         "side": "LONG",
         "count": 1,
         "first_time": "09:56",
         "first_entry": 0.04175,
-        "latest_price": 0.04142,
-        "dir_pnl_pct": -0.79
+        "latest_price": 0.04143,
+        "dir_pnl_pct": -0.77
       },
       "GOOGLSTOCKUSDT": {
         "side": "LONG",
         "count": 1,
         "first_time": "10:01",
         "first_entry": 278.72,
-        "latest_price": 279.64,
+        "latest_price": 279.65,
         "dir_pnl_pct": 0.33
       },
       "HK50USDT": {
@@ -23877,95 +23892,95 @@
         "count": 2,
         "first_time": "10:06",
         "first_entry": 22734.09,
-        "latest_price": 22780.58,
-        "dir_pnl_pct": 0.2
+        "latest_price": 22788.4,
+        "dir_pnl_pct": 0.24
       },
       "1000BONKUSDT": {
         "side": "LONG",
         "count": 2,
         "first_time": "10:06",
         "first_entry": 0.002054,
-        "latest_price": 0.002076,
-        "dir_pnl_pct": 1.07
+        "latest_price": 0.002071,
+        "dir_pnl_pct": 0.83
       },
       "AVAAIUSDT": {
         "side": "LONG",
         "count": 4,
         "first_time": "10:06",
         "first_entry": 0.006965,
-        "latest_price": 0.007016,
-        "dir_pnl_pct": 0.73
+        "latest_price": 0.007023,
+        "dir_pnl_pct": 0.83
       },
       "TSMSTOCKUSDT": {
         "side": "LONG",
         "count": 1,
         "first_time": "10:16",
         "first_entry": 360.7,
-        "latest_price": 364.87,
-        "dir_pnl_pct": 1.16
+        "latest_price": 364.94,
+        "dir_pnl_pct": 1.18
       },
       "TIAUSDT": {
         "side": "LONG",
         "count": 2,
         "first_time": "10:16",
         "first_entry": 0.3299,
-        "latest_price": 0.3279,
-        "dir_pnl_pct": -0.61
+        "latest_price": 0.3274,
+        "dir_pnl_pct": -0.76
       },
       "OKBUSDT": {
         "side": "LONG",
         "count": 1,
         "first_time": "10:31",
         "first_entry": 84.16,
-        "latest_price": 84.63,
-        "dir_pnl_pct": 0.56
+        "latest_price": 84.56,
+        "dir_pnl_pct": 0.48
       },
       "ALUMINUMUSDT": {
         "side": "LONG",
         "count": 9,
         "first_time": "10:31",
         "first_entry": 2783.55,
-        "latest_price": 2794.97,
-        "dir_pnl_pct": 0.41
+        "latest_price": 2793.79,
+        "dir_pnl_pct": 0.37
       },
       "SLSSTOCKUSDT": {
         "side": "LONG",
         "count": 3,
         "first_time": "10:35",
         "first_entry": 13.57,
-        "latest_price": 14.17,
-        "dir_pnl_pct": 4.42
+        "latest_price": 14.07,
+        "dir_pnl_pct": 3.68
       },
       "FLOKIUSDT": {
         "side": "LONG",
         "count": 1,
         "first_time": "10:41",
         "first_entry": 1.621e-05,
-        "latest_price": 1.612e-05,
-        "dir_pnl_pct": -0.56
+        "latest_price": 1.609e-05,
+        "dir_pnl_pct": -0.74
       },
       "RKLBSTOCKUSDT": {
         "side": "LONG",
         "count": 2,
         "first_time": "10:46",
         "first_entry": 51.58,
-        "latest_price": 51.9,
-        "dir_pnl_pct": 0.62
+        "latest_price": 51.98,
+        "dir_pnl_pct": 0.78
       },
       "WLDUSDT": {
         "side": "LONG",
         "count": 5,
         "first_time": "10:46",
         "first_entry": 0.2438,
-        "latest_price": 0.242,
-        "dir_pnl_pct": -0.74
+        "latest_price": 0.2417,
+        "dir_pnl_pct": -0.86
       },
       "UNITREEUSDT": {
         "side": "LONG",
         "count": 3,
         "first_time": "10:51",
         "first_entry": 120.65,
-        "latest_price": 116.83,
+        "latest_price": 116.82,
         "dir_pnl_pct": -3.17
       },
       "MERLUSDT": {
@@ -23981,64 +23996,64 @@
         "count": 1,
         "first_time": "11:06",
         "first_entry": 13.67,
-        "latest_price": 13.16,
-        "dir_pnl_pct": -3.73
+        "latest_price": 13.22,
+        "dir_pnl_pct": -3.29
       },
       "LYNUSDT": {
         "side": "LONG",
         "count": 3,
         "first_time": "11:11",
         "first_entry": 0.01961,
-        "latest_price": 0.02083,
-        "dir_pnl_pct": 6.22
+        "latest_price": 0.02073,
+        "dir_pnl_pct": 5.71
       },
       "GIGADEVSTOCKUSDT": {
         "side": "LONG",
         "count": 2,
         "first_time": "11:16",
         "first_entry": 32.99,
-        "latest_price": 34.4,
-        "dir_pnl_pct": 4.27
+        "latest_price": 34.41,
+        "dir_pnl_pct": 4.3
       },
       "MANAUSDT": {
         "side": "LONG",
         "count": 2,
         "first_time": "11:16",
         "first_entry": 0.05527,
-        "latest_price": 0.05489,
-        "dir_pnl_pct": -0.69
+        "latest_price": 0.0548,
+        "dir_pnl_pct": -0.85
       },
       "ONDOUSDT": {
         "side": "LONG",
         "count": 2,
         "first_time": "11:16",
         "first_entry": 0.278,
-        "latest_price": 0.2736,
-        "dir_pnl_pct": -1.58
+        "latest_price": 0.2732,
+        "dir_pnl_pct": -1.73
       },
       "LEADUSDT": {
         "side": "LONG",
         "count": 6,
         "first_time": "11:16",
         "first_entry": 1859.8,
-        "latest_price": 1863.2,
-        "dir_pnl_pct": 0.18
+        "latest_price": 1863.56,
+        "dir_pnl_pct": 0.2
       },
       "MURATASTOCKUSDT": {
         "side": "LONG",
         "count": 2,
         "first_time": "11:26",
         "first_entry": 32.8,
-        "latest_price": 33.73,
-        "dir_pnl_pct": 2.84
+        "latest_price": 33.86,
+        "dir_pnl_pct": 3.23
       },
       "MSTRSTOCKUSDT": {
         "side": "LONG",
         "count": 1,
         "first_time": "11:26",
         "first_entry": 82.98,
-        "latest_price": 79.29,
-        "dir_pnl_pct": -4.45
+        "latest_price": 79.23,
+        "dir_pnl_pct": -4.52
       },
       "MONADUSDT": {
         "side": "LONG",
@@ -24053,8 +24068,8 @@
         "count": 2,
         "first_time": "11:51",
         "first_entry": 0.2622,
-        "latest_price": 0.2575,
-        "dir_pnl_pct": -1.79
+        "latest_price": 0.2573,
+        "dir_pnl_pct": -1.87
       },
       "MINIMAXSTOCKUSDT": {
         "side": "LONG",
@@ -24069,16 +24084,16 @@
         "count": 2,
         "first_time": "12:01",
         "first_entry": 133.87,
-        "latest_price": 130.65,
-        "dir_pnl_pct": -2.41
+        "latest_price": 130.87,
+        "dir_pnl_pct": -2.24
       },
       "PORTALUSDT": {
         "side": "LONG",
         "count": 1,
         "first_time": "12:06",
         "first_entry": 0.01398,
-        "latest_price": 0.01273,
-        "dir_pnl_pct": -8.94
+        "latest_price": 0.0128,
+        "dir_pnl_pct": -8.44
       },
       "ZAMAUSDT": {
         "side": "LONG",
@@ -24093,32 +24108,32 @@
         "count": 2,
         "first_time": "12:16",
         "first_entry": 0.1663,
-        "latest_price": 0.1475,
-        "dir_pnl_pct": -11.3
+        "latest_price": 0.1472,
+        "dir_pnl_pct": -11.49
       },
       "QNTUSDT": {
         "side": "LONG",
         "count": 1,
         "first_time": "12:26",
         "first_entry": 139.01,
-        "latest_price": 134.8,
-        "dir_pnl_pct": -3.03
+        "latest_price": 134.67,
+        "dir_pnl_pct": -3.12
       },
       "UBUSDT": {
         "side": "LONG",
         "count": 1,
         "first_time": "12:31",
         "first_entry": 0.10361,
-        "latest_price": 0.10564,
-        "dir_pnl_pct": 1.96
+        "latest_price": 0.10558,
+        "dir_pnl_pct": 1.9
       },
       "NAS100USDT": {
         "side": "LONG",
         "count": 1,
         "first_time": "12:31",
         "first_entry": 26998.0,
-        "latest_price": 26941.0,
-        "dir_pnl_pct": -0.21
+        "latest_price": 26950.0,
+        "dir_pnl_pct": -0.18
       },
       "BICOUSDT": {
         "side": "LONG",
@@ -24133,8 +24148,8 @@
         "count": 1,
         "first_time": "12:41",
         "first_entry": 0.0693,
-        "latest_price": 0.0692,
-        "dir_pnl_pct": -0.14
+        "latest_price": 0.0691,
+        "dir_pnl_pct": -0.29
       },
       "KAITOUSDT": {
         "side": "LONG",
@@ -24149,152 +24164,152 @@
         "count": 1,
         "first_time": "12:51",
         "first_entry": 0.008132,
-        "latest_price": 0.007435,
-        "dir_pnl_pct": -8.57
+        "latest_price": 0.007441,
+        "dir_pnl_pct": -8.5
       },
       "ELSAUSDT": {
         "side": "LONG",
         "count": 1,
         "first_time": "12:56",
         "first_entry": 0.12102,
-        "latest_price": 0.11192,
-        "dir_pnl_pct": -7.52
+        "latest_price": 0.11227,
+        "dir_pnl_pct": -7.23
       },
       "IRENSTOCKUSDT": {
         "side": "LONG",
         "count": 1,
         "first_time": "13:01",
         "first_entry": 14.18,
-        "latest_price": 13.86,
-        "dir_pnl_pct": -2.26
+        "latest_price": 13.87,
+        "dir_pnl_pct": -2.19
       },
       "FETUSDT": {
         "side": "LONG",
         "count": 1,
         "first_time": "13:06",
         "first_entry": 0.1259,
-        "latest_price": 0.1217,
-        "dir_pnl_pct": -3.34
+        "latest_price": 0.1215,
+        "dir_pnl_pct": -3.49
       },
       "NESUSDT": {
         "side": "LONG",
         "count": 2,
         "first_time": "13:06",
         "first_entry": 0.2853,
-        "latest_price": 0.2487,
-        "dir_pnl_pct": -12.83
+        "latest_price": 0.2477,
+        "dir_pnl_pct": -13.18
       },
       "BMNRSTOCKUSDT": {
         "side": "LONG",
         "count": 1,
         "first_time": "13:11",
         "first_entry": 14.05,
-        "latest_price": 13.6,
-        "dir_pnl_pct": -3.2
+        "latest_price": 13.59,
+        "dir_pnl_pct": -3.27
       },
       "CLANKERUSDT": {
         "side": "LONG",
         "count": 1,
         "first_time": "13:11",
         "first_entry": 10.73,
-        "latest_price": 10.69,
-        "dir_pnl_pct": -0.37
+        "latest_price": 10.7,
+        "dir_pnl_pct": -0.28
       },
       "DELLSTOCKUSDT": {
         "side": "LONG",
         "count": 1,
         "first_time": "13:11",
         "first_entry": 326.55,
-        "latest_price": 323.94,
-        "dir_pnl_pct": -0.8
+        "latest_price": 324.02,
+        "dir_pnl_pct": -0.77
       },
       "PIEVERSEUSDT": {
         "side": "LONG",
         "count": 2,
         "first_time": "13:21",
         "first_entry": 3.8585,
-        "latest_price": 3.5194,
-        "dir_pnl_pct": -8.79
+        "latest_price": 3.5741,
+        "dir_pnl_pct": -7.37
       },
       "ZILUSDT": {
         "side": "LONG",
         "count": 1,
         "first_time": "13:41",
         "first_entry": 0.000816,
-        "latest_price": 0.000816,
-        "dir_pnl_pct": 0.0
+        "latest_price": 0.000817,
+        "dir_pnl_pct": 0.12
       },
       "KAVAUSDT": {
         "side": "LONG",
         "count": 1,
         "first_time": "13:41",
         "first_entry": 0.02724,
-        "latest_price": 0.02723,
-        "dir_pnl_pct": -0.04
+        "latest_price": 0.02726,
+        "dir_pnl_pct": 0.07
       },
       "TGTSTOCKUSDT": {
         "side": "LONG",
         "count": 3,
         "first_time": "13:51",
         "first_entry": 171.37,
-        "latest_price": 170.93,
-        "dir_pnl_pct": -0.26
+        "latest_price": 170.63,
+        "dir_pnl_pct": -0.43
       },
       "SKRUSDT": {
         "side": "LONG",
         "count": 1,
         "first_time": "13:51",
         "first_entry": 0.00923,
-        "latest_price": 0.009309,
-        "dir_pnl_pct": 0.86
+        "latest_price": 0.009305,
+        "dir_pnl_pct": 0.81
       },
       "IDUSDT": {
         "side": "LONG",
         "count": 2,
         "first_time": "14:01",
         "first_entry": 0.01947,
-        "latest_price": 0.01934,
-        "dir_pnl_pct": -0.67
+        "latest_price": 0.01932,
+        "dir_pnl_pct": -0.77
       },
       "MNTUSDT": {
         "side": "LONG",
         "count": 1,
         "first_time": "14:01",
         "first_entry": 0.3934,
-        "latest_price": 0.3959,
-        "dir_pnl_pct": 0.64
+        "latest_price": 0.3949,
+        "dir_pnl_pct": 0.38
       },
       "CCUSDT": {
         "side": "LONG",
         "count": 2,
         "first_time": "14:06",
         "first_entry": 0.07395,
-        "latest_price": 0.07432,
-        "dir_pnl_pct": 0.5
+        "latest_price": 0.07434,
+        "dir_pnl_pct": 0.53
       },
       "COPPERUSDT": {
         "side": "LONG",
         "count": 1,
         "first_time": "14:11",
         "first_entry": 5.651,
-        "latest_price": 5.573,
-        "dir_pnl_pct": -1.38
+        "latest_price": 5.576,
+        "dir_pnl_pct": -1.33
       },
       "ZHONGJISTOCKUSDT": {
         "side": "LONG",
         "count": 3,
         "first_time": "14:21",
         "first_entry": 80.91,
-        "latest_price": 76.95,
-        "dir_pnl_pct": -4.89
+        "latest_price": 76.99,
+        "dir_pnl_pct": -4.84
       },
       "WUSDT": {
         "side": "LONG",
         "count": 1,
         "first_time": "14:26",
         "first_entry": 0.008867,
-        "latest_price": 0.008935,
-        "dir_pnl_pct": 0.77
+        "latest_price": 0.008911,
+        "dir_pnl_pct": 0.5
       },
       "TAIYOYUDENSTOCKUSDT": {
         "side": "LONG",
@@ -24309,72 +24324,72 @@
         "count": 1,
         "first_time": "14:41",
         "first_entry": 20.43,
-        "latest_price": 20.65,
-        "dir_pnl_pct": 1.08
+        "latest_price": 20.63,
+        "dir_pnl_pct": 0.98
       },
       "OPUSDT": {
         "side": "LONG",
         "count": 2,
         "first_time": "14:41",
         "first_entry": 0.06886,
-        "latest_price": 0.06884,
-        "dir_pnl_pct": -0.03
+        "latest_price": 0.06873,
+        "dir_pnl_pct": -0.19
       },
       "SAGAUSDT": {
         "side": "LONG",
         "count": 2,
         "first_time": "14:46",
         "first_entry": 0.01375,
-        "latest_price": 0.01359,
-        "dir_pnl_pct": -1.16
+        "latest_price": 0.01357,
+        "dir_pnl_pct": -1.31
       },
       "GALAUSDT": {
         "side": "LONG",
         "count": 1,
         "first_time": "14:51",
         "first_entry": 0.001383,
-        "latest_price": 0.001347,
-        "dir_pnl_pct": -2.6
+        "latest_price": 0.001346,
+        "dir_pnl_pct": -2.68
       },
       "AAPLSTOCKUSDT": {
         "side": "LONG",
         "count": 1,
         "first_time": "14:56",
         "first_entry": 359.82,
-        "latest_price": 358.29,
-        "dir_pnl_pct": -0.43
+        "latest_price": 358.34,
+        "dir_pnl_pct": -0.41
       },
       "RIVERUSDT": {
         "side": "LONG",
         "count": 3,
         "first_time": "15:06",
         "first_entry": 0.536,
-        "latest_price": 0.545,
-        "dir_pnl_pct": 1.68
+        "latest_price": 0.5448,
+        "dir_pnl_pct": 1.64
       },
       "NGASUSDT": {
         "side": "LONG",
         "count": 1,
         "first_time": "15:06",
         "first_entry": 3.449,
-        "latest_price": 3.415,
-        "dir_pnl_pct": -0.99
+        "latest_price": 3.419,
+        "dir_pnl_pct": -0.87
       },
       "RAYUSDT": {
         "side": "LONG",
         "count": 2,
         "first_time": "15:11",
         "first_entry": 1.3242,
-        "latest_price": 1.3109,
-        "dir_pnl_pct": -1.0
+        "latest_price": 1.3122,
+        "dir_pnl_pct": -0.91
       },
       "THEUSDT": {
         "side": "LONG",
         "count": 1,
         "first_time": "15:11",
         "first_entry": 0.03052,
-        "latest_price": 0.0279,
-        "dir_pnl_pct": -8.58
+        "latest_price": 0.02795,
+        "dir_pnl_pct": -8.42
       },
       "ORCAUSDT": {
         "side": "LONG",
@@ -24389,112 +24404,112 @@
         "count": 1,
         "first_time": "15:21",
         "first_entry": 4.632e-05,
-        "latest_price": 4.702e-05,
-        "dir_pnl_pct": 1.51
+        "latest_price": 4.703e-05,
+        "dir_pnl_pct": 1.53
       },
       "NIGHTUSDT": {
         "side": "LONG",
         "count": 2,
         "first_time": "15:21",
         "first_entry": 0.05284,
-        "latest_price": 0.0514,
-        "dir_pnl_pct": -2.73
+        "latest_price": 0.05122,
+        "dir_pnl_pct": -3.07
       },
       "PARTIUSDT": {
         "side": "LONG",
         "count": 1,
         "first_time": "15:41",
         "first_entry": 0.04034,
-        "latest_price": 0.0427,
-        "dir_pnl_pct": 5.85
+        "latest_price": 0.04286,
+        "dir_pnl_pct": 6.25
       },
       "NBISSTOCKUSDT": {
         "side": "LONG",
         "count": 1,
         "first_time": "15:41",
         "first_entry": 92.46,
-        "latest_price": 91.59,
-        "dir_pnl_pct": -0.94
+        "latest_price": 91.62,
+        "dir_pnl_pct": -0.91
       },
       "NMRUSDT": {
         "side": "LONG",
         "count": 1,
         "first_time": "15:51",
         "first_entry": 7.025,
-        "latest_price": 7.0,
-        "dir_pnl_pct": -0.36
+        "latest_price": 6.997,
+        "dir_pnl_pct": -0.4
       },
       "HUMAUSDT": {
         "side": "LONG",
         "count": 1,
         "first_time": "16:01",
         "first_entry": 0.006418,
-        "latest_price": 0.006552,
-        "dir_pnl_pct": 2.09
+        "latest_price": 0.00654,
+        "dir_pnl_pct": 1.9
       },
       "REUSDT": {
         "side": "LONG",
         "count": 3,
         "first_time": "16:21",
         "first_entry": 0.2134,
-        "latest_price": 0.2918,
-        "dir_pnl_pct": 36.74
+        "latest_price": 0.2954,
+        "dir_pnl_pct": 38.43
       },
       "LPTUSDT": {
         "side": "LONG",
         "count": 1,
         "first_time": "16:31",
         "first_entry": 1.073,
-        "latest_price": 1.072,
-        "dir_pnl_pct": -0.09
+        "latest_price": 1.07,
+        "dir_pnl_pct": -0.28
       },
       "PENGUUSDT": {
         "side": "LONG",
         "count": 1,
         "first_time": "17:21",
         "first_entry": 0.004323,
-        "latest_price": 0.004344,
-        "dir_pnl_pct": 0.49
+        "latest_price": 0.004335,
+        "dir_pnl_pct": 0.28
       },
       "MANTRAUSDT": {
         "side": "LONG",
         "count": 1,
         "first_time": "18:11",
         "first_entry": 0.001906,
-        "latest_price": 0.001901,
-        "dir_pnl_pct": -0.26
+        "latest_price": 0.001906,
+        "dir_pnl_pct": 0.0
       },
       "TOYOTASTOCKUSDT": {
         "side": "LONG",
         "count": 1,
         "first_time": "18:11",
         "first_entry": 21.568,
-        "latest_price": 21.61,
-        "dir_pnl_pct": 0.19
+        "latest_price": 21.604,
+        "dir_pnl_pct": 0.17
       },
       "GRTUSDT": {
         "side": "LONG",
         "count": 1,
         "first_time": "18:16",
         "first_entry": 0.01636,
-        "latest_price": 0.01638,
-        "dir_pnl_pct": 0.12
+        "latest_price": 0.01635,
+        "dir_pnl_pct": -0.06
       },
       "NIUBIUSDT": {
         "side": "SHORT",
         "count": 1,
         "first_time": "18:16",
         "first_entry": 0.000931,
-        "latest_price": 0.000983,
-        "dir_pnl_pct": -5.59
+        "latest_price": 0.000995,
+        "dir_pnl_pct": -6.87
       },
       "PNUTUSDT": {
         "side": "LONG",
         "count": 1,
         "first_time": "18:21",
         "first_entry": 0.02623,
-        "latest_price": 0.02632,
-        "dir_pnl_pct": 0.34
+        "latest_price": 0.02628,
+        "dir_pnl_pct": 0.19
       },
       "ZETAUSDT": {
         "side": "LONG",
@@ -24509,64 +24524,64 @@
         "count": 1,
         "first_time": "19:21",
         "first_entry": 0.00848,
-        "latest_price": 0.00847,
-        "dir_pnl_pct": -0.12
+        "latest_price": 0.00846,
+        "dir_pnl_pct": -0.24
       },
       "SIRENUSDT": {
         "side": "LONG",
         "count": 2,
         "first_time": "19:31",
         "first_entry": 0.02542,
-        "latest_price": 0.02553,
-        "dir_pnl_pct": 0.63
+        "latest_price": 0.02557,
+        "dir_pnl_pct": 0.59
       },
       "MYXUSDT": {
         "side": "LONG",
         "count": 1,
         "first_time": "19:31",
         "first_entry": 0.03692,
-        "latest_price": 0.03656,
-        "dir_pnl_pct": -0.98
+        "latest_price": 0.03658,
+        "dir_pnl_pct": -0.92
       },
       "MRVLSTOCKUSDT": {
         "side": "LONG",
         "count": 1,
         "first_time": "19:46",
         "first_entry": 145.7,
-        "latest_price": 144.95,
-        "dir_pnl_pct": -0.51
+        "latest_price": 145.02,
+        "dir_pnl_pct": -0.47
       },
       "SHAZSTOCKUSDT": {
         "side": "LONG",
         "count": 1,
         "first_time": "19:56",
         "first_entry": 20.6,
-        "latest_price": 20.4,
-        "dir_pnl_pct": -0.97
+        "latest_price": 20.38,
+        "dir_pnl_pct": -1.07
       },
       "SYRUPUSDT": {
         "side": "LONG",
         "count": 1,
         "first_time": "20:01",
         "first_entry": 0.07158,
-        "latest_price": 0.07173,
-        "dir_pnl_pct": 0.21
+        "latest_price": 0.07175,
+        "dir_pnl_pct": 0.24
       },
       "HANAUSDT": {
         "side": "LONG",
         "count": 1,
         "first_time": "20:11",
         "first_entry": 0.01621,
-        "latest_price": 0.01594,
-        "dir_pnl_pct": -1.67
+        "latest_price": 0.01595,
+        "dir_pnl_pct": -1.6
       },
       "YGGUSDT": {
         "side": "LONG",
         "count": 1,
         "first_time": "20:21",
         "first_entry": 0.0207,
-        "latest_price": 0.0207,
-        "dir_pnl_pct": 0.0
+        "latest_price": 0.02068,
+        "dir_pnl_pct": -0.1
       }
     }
   }
